@@ -1,26 +1,53 @@
 /* Color Palette
-# - color 1
-# - color 2
-# - color 3
-# - color 4
+#001F3F - Dark Navy (header/footer background)
+#FF4136 - Spider Red (accents, section headers)
+#F5F5F5 - Light Gray (main background)
+#FFFFFF - White (content background)
+#111111 - Charcoal (main text)
 */
 
 /* Global styles 
 ------------------------------------*/
 body {
-    /*background: lightblue;*/
+  font-family: "Roboto", sans-serif;
+  background-color: #f5f5f5;
+  color: #111111;
 }
-
 
 /* Header & Footer 
 ------------------------------------*/
+header {
+  background-color: #001f3f;
+  color: #ffffff;
+}
 
-
+footer {
+  background-color: #001f3f;
+  color: #ffffff;
+}
 
 /* Work Experience
 ------------------------------------*/
-
-
+.work-experience {
+  background-color: #ffffff;
+}
 
 /* Education
 ------------------------------------*/
+.education {
+  background-color: #ffffff;
+}
+
+/* Font sizes and weights 
+------------------------------------*/
+h1 {
+  font-family: "Merriweather", serif;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "Merriweather", serif;
+  font-size: 28px;
+  font-weight: 600;
+}
