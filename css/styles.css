@@ -6,8 +6,7 @@
 #111111 - Charcoal (main text)
 */
 
-/* Global styles 
-------------------------------------*/
+/* Global styles ------------------------------------*/
 * {
   box-sizing: border-box;
 }
@@ -26,8 +25,50 @@ body {
   overflow: hidden;
 }
 
-/* Typography 
-------------------------------------*/
+/* Navigation ------------------------------------*/
+nav {
+  background-color: #001f3f;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 15px 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.nav-logo {
+  font-family: "Merriweather", serif;
+  font-size: 22px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #ff4136;
+}
+
+/* Add padding to avoid overlap with fixed nav */
+header {
+  padding-top: 80px;
+}
+
+/* Typography ------------------------------------*/
 h1 {
   font-family: "Merriweather", serif;
   font-size: 40px;
@@ -48,8 +89,7 @@ h3 {
   font-weight: 600;
 }
 
-/* Header 
-------------------------------------*/
+/* Header ------------------------------------*/
 header {
   background-color: #001f3f;
   color: #ffffff;
@@ -69,8 +109,7 @@ header h2 {
   margin: 0 auto 20px;
 }
 
-/* Columns 
-------------------------------------*/
+/* Columns ------------------------------------*/
 .column-narrow {
   width: 30%;
   float: left;
@@ -85,15 +124,27 @@ header h2 {
   min-height: 225px;
 }
 
-/* Sections 
-------------------------------------*/
-.work-experience,
-.education {
-  background-color: #ffffff;
+/* Sections ------------------------------------*/
+.work-experience {
+  background-image: linear-gradient(rgba(0, 31, 63, 0.7), rgba(0, 31, 63, 0.7)),
+    url("../images/work-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
 }
 
-/* Footer 
-------------------------------------*/
+/* Education section now has the parallax city image */
+.education {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../images/skyline.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #ffffff;
+  text-shadow: 1px 1px 3px #000;
+}
+
+/* Footer ------------------------------------*/
 footer {
   background-color: #001f3f;
   color: #ffffff;
@@ -110,4 +161,8 @@ footer {
 .contact-info a:hover {
   color: #ff4136;
   text-decoration: underline;
+}
+
+.contact-info i {
+  margin-right: 8px;
 }

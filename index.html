@@ -3,28 +3,51 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Peter Parker | Resume</title>
+    <title>Brent Eusala | Resume</title>
+
+    <!-- Google Fonts -->
     <link
       href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Font Awesome for Icons -->
+    <script
+      src="https://kit.fontawesome.com/2987b00fa3.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- External CSS -->
     <link href="./css/styles.css" rel="stylesheet" type="text/css" />
   </head>
 
   <body>
+    <!-- // Navigation -->
+    <nav>
+      <div class="nav-container">
+        <a href="#top" class="nav-logo">Brent Eusala</a>
+        <div class="nav-links">
+          <a href="#work-experience">Work</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+          <a href="./resume.pdf" download>Download PDF</a>
+        </div>
+      </div>
+    </nav>
+
     <!-- // Intro -->
-    <header>
+    <header id="top">
       <div class="content-wrap">
         <div class="column-narrow">
           <img
             src="./images/spiderman.jpg"
-            alt="Peter Parker"
+            alt="spiderman"
             class="profile-img"
           />
         </div>
 
         <div class="column-wide">
-          <h1>Peter Parker</h1>
+          <h1>Brent Eusala</h1>
           <h2>C/O 20 Ingram Street, Forest Hills, Queens, NY 11375</h2>
           <p>
             Freelance Photographer, High School Science Teacher,
@@ -37,7 +60,7 @@
 
     <main>
       <!-- // Work Experience -->
-      <section class="work-experience">
+      <section id="work-experience" class="work-experience">
         <div class="content-wrap">
           <h2>Work Experience</h2>
 
@@ -51,14 +74,10 @@
             <div class="column-wide">
               <p>
                 Captures high-quality photos of New York City's most newsworthy
-                events, with a focus on action and urban life. Known for
-                delivering exclusive, front-page content under tight deadlines.
+                events, with a focus on action and urban life.
               </p>
               <ul>
-                <li>
-                  Developed a portfolio of dynamic photography featured in the
-                  Daily Bugle.
-                </li>
+                <li>Developed a portfolio featured in the Daily Bugle.</li>
                 <li>
                   Collaborated closely with journalists and editors to support
                   breaking news coverage.
@@ -74,29 +93,21 @@
           <div class="job">
             <div class="column-narrow">
               <h3>Research Assistant</h3>
-              <p>Empire State University, New York City</p>
+              <p>Empire State University, NYC</p>
               <p>August 2018 - May 2020</p>
             </div>
             <div class="column-wide">
               <p>
                 Assisted in advanced biophysics research projects focusing on
                 molecular behavior and energy efficiency in living organisms.
-                Supported lab operations and data collection under supervision
-                of senior faculty.
               </p>
               <ul>
                 <li>
                   Conducted laboratory experiments involving cell analysis and
                   imaging technology.
                 </li>
-                <li>
-                  Maintained detailed records of research findings for academic
-                  publication.
-                </li>
-                <li>
-                  Developed innovative solutions for experimental design and
-                  safety procedures.
-                </li>
+                <li>Maintained detailed records of research findings.</li>
+                <li>Developed innovative experimental design procedures.</li>
               </ul>
             </div>
           </div>
@@ -110,21 +121,17 @@
             <div class="column-wide">
               <p>
                 Supported the newsroom's science and technology department by
-                fact-checking articles, assisting with field research, and
-                writing brief summaries on new scientific discoveries.
+                fact-checking and writing brief summaries on discoveries.
               </p>
               <ul>
                 <li>
                   Authored short pieces on scientific advancements for print and
                   online publication.
                 </li>
+                <li>Collaborated with senior writers for accuracy.</li>
                 <li>
-                  Collaborated with senior writers to ensure accuracy in
-                  scientific reporting.
-                </li>
-                <li>
-                  Gained valuable experience in both journalism and scientific
-                  communication.
+                  Gained valuable journalism and scientific communication
+                  experience.
                 </li>
               </ul>
             </div>
@@ -133,11 +140,11 @@
       </section>
 
       <!-- // Education -->
-      <section class="education">
+      <section id="education" class="education">
         <div class="content-wrap">
           <h2>Education</h2>
 
-          <h3>Empire State University - New York City, New York</h3>
+          <h3>Empire State University - New York City</h3>
           <p>Bachelor of Biophysics, 2019</p>
 
           <h3>Midtown High School - Queens, New York</h3>
@@ -147,25 +154,27 @@
     </main>
 
     <!-- // Footer & contact info -->
-    <footer>
+    <footer id="contact">
       <div class="content-wrap">
         <h2>Let's Keep in Touch!</h2>
 
         <div class="contact-info">
-          <a href="mailto:peter.parker@gmail.com">peter.parker@gmail.com</a>
+          <a href="mailto:brent.eu@gmail.com"
+            ><i class="fas fa-envelope"></i> brent.eu@gmail.com</a
+          >
           <a
             href="https://www.marvel.com/characters/spider-man-peter-parker/in-comics"
             target="_blank"
-            >marvel.com</a
+            ><i class="fas fa-globe"></i> marvel.com</a
           >
           <a
             href="https://www.linkedin.com/in/peter-parker-2a700a170/"
             target="_blank"
-            >LinkedIn</a
+            ><i class="fab fa-linkedin"></i> LinkedIn</a
           >
         </div>
 
-        <p>Copyright 2017 by Peter Parker</p>
+        <p>Copyright 2017 by Brent Eusala</p>
       </div>
     </footer>
   </body>
